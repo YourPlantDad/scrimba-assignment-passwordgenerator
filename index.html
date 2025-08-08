@@ -1,0 +1,80 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Special+Elite&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <div>
+        <h1 id="generate-h1">Generate a</h1>
+        <h1 id="random-h1">random password</h1>
+        <p>Never use an insecure password again</p>
+      </div>
+      <div id="input-container">
+        <div id="checkboxes">
+          <div>
+            <input
+              type="checkbox"
+              id="uppercase-checkbox"
+              name="uppercase-checkbox"
+              value="Uppercase"
+            /><label for="uppercase-checkbox"> Uppercase</label>
+          </div>
+          <div>
+            <input
+              type="checkbox"
+              id="lowercase-checkbox"
+              name="lowercase-checkbox"
+              value="Lowercase"
+            /><label for="lowercase-checkbox"> Lowercase</label>
+          </div>
+          <div>
+            <input
+              type="checkbox"
+              id="numbers-checkbox"
+              name="numbers-checkbox"
+              value="Numbers"
+            /><label for="numbers-checkbox"> Numbers</label>
+          </div>
+          <div>
+            <input
+              type="checkbox"
+              id="symbols-checkbox"
+              name="symbols-checkbox"
+              value="Symbols"
+            /><label for="symbols-checkbox"> Symbols</label>
+          </div>
+        </div>
+        <div id="password-length-container">
+          <label for="password-length"
+            >Password length: <span id="length-display"></span
+          ></label>
+          <input
+            type="range"
+            id="password-length"
+            name="password-length"
+            min="15"
+            max="100"
+          />
+        </div>
+      </div>
+      <button id="generate-btn">Generate passwords</button>
+      <span id="break"></span>
+      <div id="passwords-container">
+        <div class="password-box">
+          <p onclick="copyText(this)" id="password-one"></p>
+        </div>
+        <div class="password-box">
+          <p onclick="copyText(this)" id="password-two"></p>
+        </div>
+      </div>
+      <p id="click-to-copy">Click to copy!</p>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
